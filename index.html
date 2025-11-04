@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Polo Tecnológico Tacuarembó</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Polo Tecnológico Tacuarembó</h1>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#cursos">Cursos 2026</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <h2>Formando talentos locales para el mundo digital</h2>
+        <p>El Polo Tecnológico de Tacuarembó impulsa la innovación, la educación técnica y el desarrollo tecnológico en el norte del país. Su objetivo principal es brindar oportunidades de formación para jóvenes y adultos interesados en áreas de tecnología, automatización, diseño y medioambiente.</p>
+        <p>Este espacio busca conectar la educación con la producción, fortaleciendo las capacidades locales para enfrentar los desafíos del futuro. A través de la colaboración con instituciones educativas y empresas, el Polo se posiciona como un motor de crecimiento sostenible en la región.</p>
+        <a class="cta" href="#cursos">Ver cursos 2026</a>
+      </div>
+    </section>
+
+    <section id="cursos" class="seccion container">
+      <h2>Cursos planificados para 2026</h2>
+      <p>Los cursos y tecnicaturas del Polo Tecnológico Tacuarembó están diseñados para ofrecer formación práctica, innovadora y actualizada, en línea con las demandas del mercado laboral. A continuación se presentan las principales propuestas previstas para el año 2026:</p>
+      
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Tecnólogo en Óptica</h3>
+          <p>Formación avanzada en técnicas ópticas, visión industrial y mantenimiento de equipos de precisión. Dirigido a quienes buscan desempeñarse en laboratorios ópticos o industrias tecnológicas.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Especialización en Logística Forestal</h3>
+          <p>Orientada a la optimización del transporte y gestión de recursos forestales. Ideal para profesionales vinculados a la producción y exportación de madera.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Tecnicatura en Automatización y Control</h3>
+          <p>Programa centrado en la instalación y programación de controladores, sensores y sistemas automatizados. Enfocado en la industria 4.0 y la robótica aplicada.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Tecnicatura en Telecomunicaciones</h3>
+          <p>Capacitación integral sobre redes de datos, infraestructura de comunicación y conectividad. Incluye fundamentos de fibra óptica y sistemas inalámbricos.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Tecnicatura en Control Ambiental</h3>
+          <p>Formación técnica en monitoreo ambiental, gestión de residuos y evaluación de impacto ambiental. Ideal para quienes buscan contribuir a un desarrollo sostenible.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Bachillerato en Robótica y Automatismo</h3>
+          <p>Orientado a estudiantes de nivel medio que deseen introducirse en robótica educativa, sensores y diseño de sistemas inteligentes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion container">
+      <h2>Contacto</h2>
+      <p>¿Querés conocer más sobre el Polo Tecnológico o inscribirte en alguno de los cursos? Completá el siguiente formulario y nos pondremos en contacto contigo.</p>
+      <form id="contactForm" onsubmit="return enviarFormulario(event)">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="tuemail@ejemplo.com" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Escribí tu mensaje..." rows="5" required></textarea>
+
+        <button type="submit" class="btn">Enviar mensaje</button>
+      </form>
+      <p class="nota">Diseñado por <strong>Ramiro</strong> (Diseñador web) & <strong>Josemaría</strong> (Redactor de contenido)</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Polo Tecnológico Tacuarembó — Proyecto académico</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
